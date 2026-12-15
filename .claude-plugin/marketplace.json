@@ -1,0 +1,14 @@
+{
+  "name": "a1b2",
+  "description": "The a1b2 way of working with Claude Code.",
+  "owner": {
+    "name": "alessio1783"
+  },
+  "plugins": [
+    {
+      "name": "a1b2",
+      "source": "./",
+      "description": "You direct, Claude executes. One question at a time with a recommended answer, mocks before code, plans that survive a devil's advocate, short reports you answer with \"a1 b2\"."
+    }
+  ]
+}

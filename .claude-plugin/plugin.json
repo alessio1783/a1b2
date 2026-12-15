@@ -1,0 +1,12 @@
+{
+  "name": "a1b2",
+  "description": "You direct, Claude executes. One question at a time with a recommended answer, mocks before code, plans that survive a devil's advocate, short reports you answer with \"a1 b2\".",
+  "version": "0.1.0",
+  "author": {
+    "name": "alessio1783"
+  },
+  "homepage": "https://github.com/alessio1783/a1b2",
+  "repository": "https://github.com/alessio1783/a1b2",
+  "license": "MIT",
+  "keywords": ["workflow", "collaboration", "planning", "mockups", "code-review", "plain-language"]
+}
