@@ -4,7 +4,7 @@
 
 *[Read it in English](README.md)*
 
-Claude Code senza muri di testo. Claude ti dice cosa è cambiato in poche righe e ti dà opzioni numerate. Tu rispondi `a1 b2` e il lavoro va avanti.
+Claude Code ti chiede una cosa alla volta, con opzioni numerate. Tu rispondi `a1 b2` e il lavoro va avanti.
 
 ![Claude racconta una modifica finita in poche righe, poi chiede due decisioni con opzioni numerate. La risposta scritta sotto è «a1 b2» e le due opzioni scelte si accendono.](assets/demo.it.svg)
 
@@ -26,6 +26,18 @@ Apri una sessione nuova e lancia `/a1b2:setup`. Se lo salti, valgono le scelte p
 Nasce da mesi di lavoro quotidiano su un grosso gestionale. Claude sbagliava di rado il codice. Sbagliava spesso il modo di dire le cose, e una risposta tornava sempre: «non ho capito».
 
 Per questo sono regole sulla conversazione, non sul codice. Tu dirigi e Claude esegue. Sai sempre cosa è cambiato, cosa devi fare tu e cosa resta aperto.
+
+## Con e senza
+
+Le stesse tre richieste, lo stesso piccolo progetto, lo stesso modello, due prove ciascuna.
+
+| Richiesta | Senza a1b2 | Con a1b2 |
+|---|---|---|
+| Un'idea vaga: «i clienti devono poter fare il reso online» | 4 domande insieme, circa 365 parole | 1 domanda con tre opzioni, circa 230 parole |
+| Una piccola aggiunta: «avvisa quando le scorte sono basse» | Il limite di 5 è un'ipotesi, detta nel testo, circa 95 parole | Il limite di 5 è una decisione con opzioni, circa 145 parole |
+| La correzione di un errore | Resoconto chiaro, circa 105 parole | Resoconto chiaro, circa 115 parole |
+
+Quindi non sempre scrive meno. Chi dice meno sei tu. Le risposte complete, in inglese e non ritoccate, sono in [EXAMPLES.md](EXAMPLES.md).
 
 ## Sempre attivo
 

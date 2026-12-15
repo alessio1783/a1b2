@@ -4,7 +4,7 @@
 
 *[Leggi in italiano](README.it.md)*
 
-Claude Code without the walls of text. Claude tells you what changed in a few lines and gives you numbered options. You answer `a1 b2`, and the work goes on.
+Claude Code asks one thing at a time, with numbered options. You answer `a1 b2`, and the work goes on.
 
 ![Claude reports on a finished change in a few short lines, then asks two decisions with numbered options. The answer typed below is "a1 b2", and the two chosen options light up.](assets/demo.svg)
 
@@ -24,6 +24,18 @@ Start a new session and run `/a1b2:setup`. If you skip the setup, you get the de
 It comes from months of daily work on a large business application. Claude was rarely wrong about the code. It was often wrong about how to say things, and one reply kept coming back: "I don't get it".
 
 So these are rules about the conversation, not about the code. You direct and Claude executes. You always know what changed, what you have to do and what is still open.
+
+## With and without
+
+Same three requests, same small project, same model, two runs each.
+
+| Request | Without a1b2 | With a1b2 |
+|---|---|---|
+| A vague idea: "customers should return products online" | 4 questions at once, about 365 words | 1 question with three options, about 230 words |
+| A small feature: "add a low stock warning" | The limit of 5 is a guess, mentioned in the text, about 95 words | The limit of 5 is a decision with options, about 145 words |
+| A bug fix | A clear report, about 105 words | A clear report, about 115 words |
+
+So it does not always write less. You are the one who says less. The full answers are in [EXAMPLES.md](EXAMPLES.md), unedited.
 
 ## Always on
 
