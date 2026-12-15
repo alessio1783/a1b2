@@ -46,4 +46,4 @@ For work with several steps, the next stop is `/a1b2:plan`.
 
 ---
 
-This skill grew out of "grilling" by Matt Pocock (MIT License). See the LICENSE file of this plugin.
+This skill grew out of "grilling" by Matt Pocock (MIT License). See the LICENSE file next to this one.
