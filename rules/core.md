@@ -6,7 +6,7 @@ What the person says in this conversation, in CLAUDE.md or in memory wins over t
 
 ## Preferences
 
-The person's choices are the `key: value` lines between the two file paths and this text. If those lines are missing, the setup was never run: use the values marked (default), and close your first reply of the conversation, whatever its shape but not while running the setup, with the line "a1b2 is using its defaults. Run /a1b2:setup to choose."
+The person's choices are on the line that starts with `a1b2:` in their CLAUDE.md. A line in the project's CLAUDE.md wins over the personal one. If there is no such line, the setup was never run: use the values marked (default), and close your first reply of the conversation, whatever its shape but not while running the setup, with the line "a1b2 is using its defaults. Run /a1b2:setup to choose."
 
 - `tools`: `ask` (default) or `never`
 - `pauses`: `each-step` (default) or `at-the-end`

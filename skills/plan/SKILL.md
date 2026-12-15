@@ -30,7 +30,7 @@ Put the riskiest step early, while changing direction is still cheap.
 
 ## Review
 
-Follow the `reviews` preference and read the a1b2 review guide, at the path given at the start of the session. One round, then fix what it proved. After that the plan is ready: every extra round finds something, and at some point you have to start.
+Follow the `reviews` preference and read `review.md`, in the folder of this skill. One round, then fix what it proved. After that the plan is ready: every extra round finds something, and at some point you have to start.
 
 ## Hand it over
 

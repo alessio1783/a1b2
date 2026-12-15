@@ -36,6 +36,6 @@ An agent's report is a claim. Check the diff before you pass it on.
 
 ## At the end
 
-1. Review the whole diff according to the `reviews` preference and the a1b2 review guide, at the path given at the start of the session. Fix what was proved, and try those fixes for real as well.
+1. Review the whole diff according to the `reviews` preference and the guide `../plan/review.md`, next to the folder of this skill. Fix what was proved, and try those fixes for real as well.
 2. Clean up the temporary files, worktrees and branches you made, and leave `git status` either clean or explained.
 3. Send the final report. Merging, pushing and releasing wait for the order.

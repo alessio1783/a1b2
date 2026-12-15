@@ -1,5 +1,5 @@
 {
-  "description": "Loads the person's a1b2 preferences, if any, and the always-on rules. `echo` and `cat` joined by `;` are valid in both bash and PowerShell, so no script and no runtime are needed.",
+  "description": "Loads the always-on rules. `cat` works in both bash and PowerShell, so no script and no runtime are needed.",
   "hooks": {
     "SessionStart": [
       {
@@ -7,7 +7,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo \"a1b2 preferences file: ${CLAUDE_PLUGIN_DATA}/preferences.md\"; echo \"a1b2 review guide: ${CLAUDE_PLUGIN_ROOT}/rules/review.md\"; cat \"${CLAUDE_PLUGIN_DATA}/preferences.md\"; cat \"${CLAUDE_PLUGIN_ROOT}/rules/core.md\""
+            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/rules/core.md\""
           }
         ]
       }

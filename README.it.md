@@ -19,7 +19,7 @@ In Claude Code:
 /plugin install a1b2@a1b2
 ```
 
-Apri una sessione nuova e lancia `/a1b2:setup`. Se lo salti, valgono le scelte predefinite.
+Apri una sessione nuova e lancia `/a1b2:setup`. Salva le tue scelte in una riga del tuo `CLAUDE.md`, dopo il tuo permesso. Se lo salti, valgono le scelte predefinite.
 
 ## Perché esiste
 
@@ -72,7 +72,7 @@ Con `/a1b2:setup` cambi le regole su cui ognuno la pensa a modo suo:
 | Resoconti | `short` (corti) | `normal` (normali) |
 | Revisioni | `full` (tre agenti) | `single` (uno), `none` (nessuna) |
 
-Il tuo CLAUDE.md e quello che scrivi in chat vincono sempre sul plugin.
+Il tuo CLAUDE.md e quello che scrivi in chat vincono sempre sul plugin. Un progetto può avere la sua riga `a1b2:`, che vince su quella personale. Se disinstalli il plugin, cancella la riga.
 
 ## Quanto consuma
 

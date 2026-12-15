@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Setup
 
-Ask the five questions below, one at a time, in the person's language. The preferences file is the path given at the start of the session, on the line "a1b2 preferences file". If it exists, read it first and say which value is in use now.
+Ask the five questions below, one at a time, in the person's language. The choices live on one line that starts with `a1b2:`, in the person's own instructions: the file `~/.claude/CLAUDE.md`. Use the file tools on it, not the shell. If the line is there, say which value is in use now.
 
 The first option is the default and the recommended one. If the person says "keep the defaults", stop asking and save the defaults.
 
@@ -27,14 +27,12 @@ The first option is the default and the recommended one. If the person says "kee
    - `single`: one independent reviewer.
    - `none`: nobody, I check my own work.
 
-Then write that file, with these lines and nothing else:
+Then save the line in that file:
 
 ```
-tools: ask
-pauses: each-step
-commits: on-order
-reports: short
-reviews: full
+a1b2: tools=ask, pauses=each-step, commits=on-order, reports=short, reviews=full
 ```
 
-Follow the new choices from now on in this conversation. New conversations load them on their own. Close with the five choices in one line each, and say that running `/a1b2:setup` again changes them.
+The file is theirs, so read it before you touch it. If it has an `a1b2:` line, replace that line only. Otherwise add the line at the end, after an empty line. If there is no file, create it with this line. Change nothing else in it. If you are not allowed to write it, give them the line and say where to paste it.
+
+Follow the new choices from now on in this conversation. New conversations load them on their own. Close with the five choices in one line each, and say where the line is and that running `/a1b2:setup` again changes it.

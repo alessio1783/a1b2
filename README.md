@@ -17,7 +17,7 @@ In Claude Code:
 /plugin install a1b2@a1b2
 ```
 
-Start a new session and run `/a1b2:setup`. If you skip the setup, you get the defaults.
+Start a new session and run `/a1b2:setup`. It saves your choices as one line in your own `CLAUDE.md`, after you approve it. If you skip the setup, you get the defaults.
 
 ## Why it exists
 
@@ -70,7 +70,7 @@ A big piece of work usually goes `ask`, `mock`, `plan`, `build`. Small things ne
 | Reports | `short` | `normal` |
 | Reviews | `full` (three agents) | `single`, `none` |
 
-Your CLAUDE.md and what you say in the chat always win over the plugin.
+Your CLAUDE.md and what you say in the chat always win over the plugin. A project can have its own `a1b2:` line, and it wins over your personal one. If you uninstall the plugin, delete the line.
 
 ## Cost
 
